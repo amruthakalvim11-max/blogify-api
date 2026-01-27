@@ -1,0 +1,21 @@
+{
+  "name": "blogify-api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amruthakalvim11-max/blogify-api.git"
+  },
+  "bugs": {
+    "url": "https://github.com/amruthakalvim11-max/blogify-api/issues"
+  },
+  "homepage": "https://github.com/amruthakalvim11-max/blogify-api#readme"
+}
